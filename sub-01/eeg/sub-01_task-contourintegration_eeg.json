@@ -1,0 +1,30 @@
+{
+  "TaskName": "contourintegration",
+  "Manufacturer": "Brain Products",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 500.0,
+  "SoftwareFilters": {
+    "SourcePreprocessing": {
+      "Description": "Artifact cleaning and ICA described in GeneratedBy and the linked paper."
+    }
+  },
+  "RecordingDuration": 2831.668,
+  "RecordingType": "continuous",
+  "EEGReference": "Average reference applied in the upstream preprocessing pipeline.",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGChannelCount": 62,
+  "EOGChannelCount": 1,
+  "ECGChannelCount": 1,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "ManufacturersModelName": "BrainAmp MR plus",
+  "TaskDescription": "Detection of contour versus non-contour Gabor stimuli with a six-point certainty response.",
+  "HardwareFilters": {
+    "Acquisition": {
+      "LowpassCutoffHz": 100,
+      "NotchFrequencyHz": 50
+    }
+  }
+}

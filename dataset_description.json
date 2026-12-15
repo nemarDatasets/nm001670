@@ -1,0 +1,41 @@
+{
+  "Name": "Ensemble Empirical Mode Decomposition Analysis of EEG Data collected during a Contour Integration Task",
+  "BIDSVersion": "1.10.1",
+  "DatasetType": "derivative",
+  "Version": "1.0.0",
+  "DatasetVersion": "1.0.0",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Karema Al-Subari",
+    "Saad Al-Baddai",
+    "Anna Maria Tomé",
+    "Gregor Volberg",
+    "Rainer Hammwöhner",
+    "Elmar Lang"
+  ],
+  "EthicsApprovals": [
+    "This study also was approved by the local ethics committee (study number 10-101-0035)."
+  ],
+  "HowToAcknowledge": "Cite the pinned Harvard Dataverse dataset version 7.5 and the linked article DOI 10.1371/journal.pone.0119489.",
+  "SourceDatasets": [
+    {
+      "URL": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/28432&version=7.5",
+      "DOI": "10.7910/DVN/28432",
+      "Version": "7.5"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1371/journal.pone.0119489"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Upstream EEG/fMRI artifact-cleaning and ICA pipeline",
+      "Description": "The source release reports MR-gradient artifact removal, downsampling from 5000 Hz to 500 Hz, cardioballistic/blink/eye-movement/muscle artifact cleaning, extended-INFOMAX ICA component removal, and back-projection."
+    },
+    {
+      "Name": "NEMAR Digestion Framework EEGLAB-to-BrainVision conversion",
+      "Version": "2026-12-15",
+      "Description": "Format conversion, EEG/EOG/ECG channel typing, and removal of source filenames; no additional signal processing."
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+1.0.0 2026-12-15
+  - Converted one cleaned EEGLAB recording for each of 18 participants to derivative BIDS BrainVision.
+  - Retained documented contour/non-contour responses and other source event labels; omitted cardiac-peak processing annotations.
+  - Omitted source archives, native EEGLAB copies, and one uncorrected alternative of subject 9.

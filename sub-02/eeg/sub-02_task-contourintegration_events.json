@@ -1,0 +1,61 @@
+{
+  "onset": {
+    "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
+    "Units": "s"
+  },
+  "sample": {
+    "Description": "The event onset time in number of sampling points.First sample is 0."
+  },
+  "value": {
+    "Description": "Integer event identifier assigned during BrainVision conversion; trial_type preserves the source label."
+  },
+  "trial_type": {
+    "Description": "Source EEGLAB event label. T1–T6 and D1–D6 are documented by the source; all other labels are retained without inferred meaning.",
+    "Levels": {
+      "D1": "distractor/non-contour stimulus; sure contour; classified upstream as false alarm.",
+      "D2": "distractor/non-contour stimulus; response 2 on the six-point certainty scale; classified upstream as false alarm.",
+      "D3": "distractor/non-contour stimulus; response 3 on the six-point certainty scale; classified upstream as false alarm.",
+      "D4": "distractor/non-contour stimulus; response 4 on the six-point certainty scale; classified upstream as correct rejection.",
+      "D5": "distractor/non-contour stimulus; response 5 on the six-point certainty scale; classified upstream as correct rejection.",
+      "D6": "distractor/non-contour stimulus; sure non-contour; classified upstream as correct rejection.",
+      "Null": "Raw source event label; meaning not documented upstream.",
+      "S 11": "Raw source event label; meaning not documented upstream.",
+      "S 12": "Raw source event label; meaning not documented upstream.",
+      "S 13": "Raw source event label; meaning not documented upstream.",
+      "S 14": "Raw source event label; meaning not documented upstream.",
+      "S 21": "Raw source event label; meaning not documented upstream.",
+      "S 22": "Raw source event label; meaning not documented upstream.",
+      "S 23": "Raw source event label; meaning not documented upstream.",
+      "S 24": "Raw source event label; meaning not documented upstream.",
+      "S 31": "Raw source event label; meaning not documented upstream.",
+      "S 32": "Raw source event label; meaning not documented upstream.",
+      "S 33": "Raw source event label; meaning not documented upstream.",
+      "S 34": "Raw source event label; meaning not documented upstream.",
+      "S 41": "Raw source event label; meaning not documented upstream.",
+      "S 42": "Raw source event label; meaning not documented upstream.",
+      "S 43": "Raw source event label; meaning not documented upstream.",
+      "S 44": "Raw source event label; meaning not documented upstream.",
+      "S 51": "Raw source event label; meaning not documented upstream.",
+      "S 52": "Raw source event label; meaning not documented upstream.",
+      "S 53": "Raw source event label; meaning not documented upstream.",
+      "S 54": "Raw source event label; meaning not documented upstream.",
+      "S 61": "Raw source event label; meaning not documented upstream.",
+      "S 62": "Raw source event label; meaning not documented upstream.",
+      "S 63": "Raw source event label; meaning not documented upstream.",
+      "S 64": "Raw source event label; meaning not documented upstream.",
+      "S100": "Raw source event label; meaning not documented upstream.",
+      "T1": "target/contour stimulus; sure contour; classified upstream as hit.",
+      "T2": "target/contour stimulus; response 2 on the six-point certainty scale; classified upstream as hit.",
+      "T3": "target/contour stimulus; response 3 on the six-point certainty scale; classified upstream as hit.",
+      "T4": "target/contour stimulus; response 4 on the six-point certainty scale; classified upstream as miss.",
+      "T5": "target/contour stimulus; response 5 on the six-point certainty scale; classified upstream as miss.",
+      "T6": "target/contour stimulus; sure non-contour; classified upstream as miss.",
+      "boundary": "Raw source event label; meaning not documented upstream.",
+      "rt": "Raw source event label; meaning not documented upstream."
+    }
+  }
+}
