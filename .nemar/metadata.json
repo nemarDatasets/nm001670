@@ -1,0 +1,75 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Karema Al-Subari": {},
+    "Saad Al-Baddai": {},
+    "Anna Maria Tomé": {},
+    "Gregor Volberg": {},
+    "Rainer Hammwöhner": {},
+    "Elmar Lang": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.7910/DVN/28432",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0119489",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001670",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001670",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Ensemble Empirical Mode Decomposition Analysis of EEG Data collected during a Contour Integration Task",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "6.24 GB (19 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "A derivative BIDS conversion of cleaned EEG recordings from 18 participants performing a contour integration task, originally recorded during simultaneous EEG/fMRI and analyzed with ensemble empirical mode decomposition. The recordings include 62 EEG channels plus EOG and ECG, sampled at 500 Hz after upstream removal of MR-gradient, cardioballistic, and ocular/muscle artifacts via extended-INFOMAX ICA. Events are annotated by target/distractor type and participant certainty response.",
+  "methods_description": "EEG was acquired with a 64-channel BrainAmp MR plus system (62 scalp electrodes plus EOG and ECG) at 5000 Hz with a 0.1-100 Hz passband and 50 Hz notch filter. Upstream processing removed MR-gradient and cardioballistic artifacts, downsampled to 500 Hz, and cleaned blink, eye-movement, and muscle artifacts using extended-INFOMAX ICA with back-projection. The conversion changed the format from EEGLAB to BrainVision without further signal processing.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "contour integration"
+    },
+    {
+      "term": "ensemble empirical mode decomposition"
+    },
+    {
+      "term": "simultaneous EEG-fMRI"
+    },
+    {
+      "term": "independent component analysis"
+    },
+    {
+      "term": "visual perception"
+    }
+  ],
+  "source_hash": "dac82f38f7c2d4a1a4b0bd07aa42ae9fac1a1ff79b3fcfbec6a7c10ae8fbc542"
+}
