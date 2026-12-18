@@ -37,5 +37,6 @@
       "Version": "2026-12-15",
       "Description": "Format conversion, EEG/EOG/ECG channel typing, and removal of source filenames; no additional signal processing."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001670"
 }
