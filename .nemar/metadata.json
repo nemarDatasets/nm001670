@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Ensemble Empirical Mode Decomposition Analysis of EEG Data collected during a Contour Integration Task",
+  "description": "A BIDS derivative conversion of cleaned EEG recordings from 18 participants performing a contour integration task, originally recorded inside an MR scanner and analysed with ensemble empirical mode decomposition. The recordings include 62 EEG channels plus EOG and ECG, sampled at 500 Hz after upstream removal of MR-gradient, cardioballistic, ocular and muscle artifacts via ICA. Source EEGLAB files were converted to BrainVision format with event labels retained for target/distractor stimuli and certainty responses.",
+  "methods_description": "Original acquisition used a 64-channel BrainAmp MR plus system (62 scalp electrodes plus EOG and ECG) at 5000 Hz with a 0.1-100 Hz passband and 50 Hz notch filter. Upstream processing removed MR-gradient and cardioballistic artifacts, downsampled to 500 Hz, cleaned blink, eye-movement and muscle artifacts, and applied extended-INFOMAX ICA with back-projection after removing artifact components. The conversion to BrainVision applied no further filtering or resampling.",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
   "authors": {
     "Karema Al-Subari": {},
     "Saad Al-Baddai": {},
@@ -9,6 +14,26 @@
     "Rainer Hammwöhner": {},
     "Elmar Lang": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "contour integration"
+    },
+    {
+      "term": "ensemble empirical mode decomposition"
+    },
+    {
+      "term": "simultaneous EEG-fMRI"
+    },
+    {
+      "term": "independent component analysis"
+    },
+    {
+      "term": "visual perception"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.7910/DVN/28432",
@@ -31,45 +56,22 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Ensemble Empirical Mode Decomposition Analysis of EEG Data collected during a Contour Integration Task",
-  "license": "CC0-1.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "6.24 GB (19 files)"
   ],
   "formats": [
     ".eeg",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "A derivative BIDS conversion of cleaned EEG recordings from 18 participants performing a contour integration task, originally recorded during simultaneous EEG/fMRI and analyzed with ensemble empirical mode decomposition. The recordings include 62 EEG channels plus EOG and ECG, sampled at 500 Hz after upstream removal of MR-gradient, cardioballistic, and ocular/muscle artifacts via extended-INFOMAX ICA. Events are annotated by target/distractor type and participant certainty response.",
-  "methods_description": "EEG was acquired with a 64-channel BrainAmp MR plus system (62 scalp electrodes plus EOG and ECG) at 5000 Hz with a 0.1-100 Hz passband and 50 Hz notch filter. Upstream processing removed MR-gradient and cardioballistic artifacts, downsampled to 500 Hz, and cleaned blink, eye-movement, and muscle artifacts using extended-INFOMAX ICA with back-projection. The conversion changed the format from EEGLAB to BrainVision without further signal processing.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "contour integration"
-    },
-    {
-      "term": "ensemble empirical mode decomposition"
-    },
-    {
-      "term": "simultaneous EEG-fMRI"
-    },
-    {
-      "term": "independent component analysis"
-    },
-    {
-      "term": "visual perception"
-    }
-  ],
-  "source_hash": "dac82f38f7c2d4a1a4b0bd07aa42ae9fac1a1ff79b3fcfbec6a7c10ae8fbc542"
+  "source_hash": "03f429bab6d0afebcb774a4a8dbb1dbf1a593e705f711dc565d2240d05814c58"
 }
